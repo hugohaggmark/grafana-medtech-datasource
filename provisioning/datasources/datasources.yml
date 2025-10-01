@@ -1,0 +1,12 @@
+apiVersion: 1
+
+datasources:
+  - name: 'medtech'
+    type: 'grafana-medtech-datasource'
+    access: proxy
+    isDefault: false
+    orgId: 1
+    version: 1
+    editable: true
+    jsonData:
+      url: 'https://d14fa38qiwhyfd.cloudfront.net/dicomweb'
